@@ -1,6 +1,8 @@
-﻿# AMAP-Studio Documentation
+﻿# About AMAP-Studio 
 
 Official documentation for AMAP-Studio.
 
-- Documentation: https://hatoghx.github.io/AMAP-Studio/
-- Issue tracker: https://github.com/hatoghx/AMAP-Studio/issues
+- Documentation: https://amap.hatoghx.com/docs/
+- Official Website: https://amap.hatoghx.com
+- UE MMD Pro: AMAP-Studio
+- UE MMD Standard: ue5-mmd-toolkit
