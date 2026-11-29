@@ -1,8 +1,8 @@
 (function(){
 var C={
-ja:{home:"ホーム",shop:"製品",docs:"ドキュメント",faq:"Q&A",history:"購入履歴",pub:"派戸",buy:"購入する",cq:"インストール",cf:"主要機能",cr:"動作環境",cs:"技術仕様"},
-en:{home:"Home",shop:"Products",docs:"Docs",faq:"Q&A",history:"Purchases",pub:"Hato",buy:"Buy now",cq:"Install",cf:"Features",cr:"Requirements",cs:"Specs"},
-zh:{home:"首页",shop:"产品",docs:"文档",faq:"Q&A",history:"购买记录",pub:"派戸",buy:"购买",cq:"安装",cf:"主要功能",cr:"运行环境",cs:"技术规格"}
+ja:{home:"ホーム",shop:"製品",docs:"ドキュメント",faq:"Q&A",history:"購入履歴",license:"ライセンス",pub:"派戸",buy:"購入する",cq:"インストール",cf:"主要機能",cr:"動作環境",cs:"技術仕様"},
+en:{home:"Home",shop:"Products",docs:"Docs",faq:"Q&A",history:"Purchases",license:"License",pub:"Hato",buy:"Buy now",cq:"Install",cf:"Features",cr:"Requirements",cs:"Specs"},
+zh:{home:"首页",shop:"产品",docs:"文档",faq:"Q&A",history:"购买记录",license:"许可证",pub:"派戸",buy:"购买",cq:"安装",cf:"主要功能",cr:"运行环境",cs:"技术规格"}
 };
 var DL={ja:"ja",en:"en",zh:"en"};
 var P=window.D||{};
