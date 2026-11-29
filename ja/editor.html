@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141414">
+<title>エディタ連携 | AMAP-Studio ドキュメント</title>
+<meta name="description" content="AMAP-Studio 公式ドキュメント - Unreal Engine 5.8 向け PMX/VMD パイプライン、SDEF 変形、Bullet 物理、ライブ入力プラグイン。">
+<meta property="og:title" content="AMAP-Studio ドキュメント"><meta property="og:image" content="https://amap.hatoghx.com/img/amap-n.png">
+<link rel="icon" href="../img/amap-n.png">
+<link rel="stylesheet" href="../css/style.css?v=20261130">
+</head>
+<body data-nav="docs" data-docslang="ja">
+<header><div class="wrap top"><a class="brand" href="https://amap.hatoghx.com/" data-store><img src="../img/amap-n.png" alt=""><span>AMAP-N</span></a><button type="button" class="menu-btn" id="open" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button></div></header><div class="scrim" id="scrim"></div><nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert><div class="drawer-top"><button type="button" class="close-btn" id="close" aria-label="Close"><i></i></button></div><ul><li style="--i:0"><a href="https://amap.hatoghx.com/" data-store><b data-i="home">ホーム</b></a></li><li style="--i:1"><a href="https://amap.hatoghx.com/products" data-store><b data-i="shop">製品</b></a></li><li style="--i:2"><a href="../ja/" data-doc aria-current="page"><b data-i="docs">ドキュメント</b></a></li><li style="--i:3"><a href="https://amap.hatoghx.com/faq" data-store><b data-i="faq">Q&amp;A</b></a></li><li style="--i:4"><a href="https://amap.hatoghx.com/purchases" data-store><b data-i="history">購入履歴</b></a></li></ul><div class="lg" role="group" aria-label="Language"><button type="button" data-v="ja">日本語</button><button type="button" data-v="en">English</button><button type="button" data-v="zh">简体中文</button></div></nav>
+<main class="wrap"><div class="docs">
+<aside class="side"><div class="menu-group"><a class="menu-title" href="./">導入ガイド</a></div><div class="menu-group"><a class="menu-title" href="features.html">機能一覧</a></div><div class="menu-group cur"><a class="menu-title" href="editor.html">エディタ連携</a><ul class="menu-list"><li class="menu-item"><a href="#menu">エディタメニュー</a></li><li class="menu-item"><a href="#dependencies">依存関係</a></li></ul></div><div class="menu-group"><a class="menu-title" href="reference.html">リファレンス</a></div></aside>
+<article class="doc"><details class="mnav"><summary>目次</summary><div class="menu-group"><a class="menu-title" href="./">導入ガイド</a></div><div class="menu-group"><a class="menu-title" href="features.html">機能一覧</a></div><div class="menu-group cur"><a class="menu-title" href="editor.html">エディタ連携</a><ul class="menu-list"><li class="menu-item"><a href="#menu">エディタメニュー</a></li><li class="menu-item"><a href="#dependencies">依存関係</a></li></ul></div><div class="menu-group"><a class="menu-title" href="reference.html">リファレンス</a></div></details><h1 class="pg">エディタ連携</h1>
+<section id="menu">
+      <h2 class="section-heading">エディタメニュー機能</h2>
+      <p>メインメニューバーの <strong>AMAP Studio</strong> メニューから、以下の機能を使えます。カメラのVMDは、シーケンサーのボタンから扱います。</p>
+      <div class="table-wrap">
+        <table>
+<tr><th>区分</th><th>項目名</th><th>機能内容</th></tr>
+<tr><td><span style="white-space:nowrap">修正</span></td><td><strong>捩り位置補正</strong></td><td>捩じりボーンを、上下の関節を結ぶ直線上へ戻します。</td></tr>
+<tr><td><span style="white-space:nowrap">修正</span></td><td><strong>SDEF再適用</strong></td><td>PMXのSDEFを再適用します。</td></tr>
+<tr><td><span style="white-space:nowrap">追加インポート</span></td><td><strong>ABPノード追加</strong></td><td>アニメーションブループリントに、PMXのIK、Bullet物理、頂点以外のモーフを適用します。</td></tr>
+<tr><td><span style="white-space:nowrap">追加インポート</span></td><td><strong>リグ</strong></td><td>IK Rig、Control Rig、ゲーム操作用アニメーションアセットを作成します。</td></tr>
+<tr><td><span style="white-space:nowrap">追加インポート</span></td><td><strong>リターゲッタ</strong></td><td>インポート済みのPMXと別のスケルタルメッシュの間で、IK Retargeterを作成します。</td></tr>
+<tr><td><span style="white-space:nowrap">編集</span></td><td><strong>マテリアル</strong></td><td>インポート済みのスケルタルメッシュのマテリアルタイプを変更します。</td></tr>
+<tr><td><span style="white-space:nowrap">編集</span></td><td><strong>物理演算結果のベイク</strong></td><td>物理とIKを含む最終ポーズを、新しいアニメーションシーケンスへベイクします。</td></tr>
+<tr><td><span style="white-space:nowrap">エクスポート</span></td><td><strong>VMD エクスポート設定</strong></td><td>アニメーションシーケンスをVMDファイルにエクスポートします。</td></tr>
+</table>
+      </div>
+    </section>
+<section id="dependencies">
+      <h2 class="section-heading">依存関係</h2>
+      <h3 class="sub-heading">標準同梱エンジンプラグイン（UE 5.8 標準）</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>プラグイン</th><th>用途</th></tr>
+          <tr><td><code>IKRig</code>, <code>ControlRig</code></td><td>アニメーションリグ生成および IK 計算。</td></tr>
+          <tr><td><code>ComputeFramework</code>, <code>DeformerGraph</code></td><td>SDEF 変形シェーダーの GPU 実行。</td></tr>
+          
+        </table>
+      </div>
+      </section><nav class="pager"><a class="pv2" href="features.html"><small>前へ</small>機能一覧</a><a class="nx2" href="reference.html"><small>次へ</small>リファレンス</a></nav></article>
+<aside class="toc"><div class="toc-title">目次</div><ul class="toc-list"><li><a href="#menu">エディタメニュー</a></li><li><a href="#dependencies">依存関係</a></li></ul></aside>
+</div>
+<footer class="ft">© 2026 hato. All rights reserved.</footer>
+</main>
+<script src="../js/app.js?v=20261130"></script>
+</body></html>

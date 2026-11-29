@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141414">
+<title>Core Features | AMAP-Studio Documentation</title>
+<meta name="description" content="Official documentation for AMAP-Studio - Unreal Engine 5.8 plugin for PMX/VMD pipeline, SDEF deformation, Bullet physics, and live input.">
+<meta property="og:title" content="AMAP-Studio Documentation"><meta property="og:image" content="https://amap.hatoghx.com/img/amap-n.png">
+<link rel="icon" href="../img/amap-n.png">
+<link rel="stylesheet" href="../css/style.css?v=20261130">
+</head>
+<body data-nav="docs" data-docslang="en">
+<header><div class="wrap top"><a class="brand" href="https://amap.hatoghx.com/" data-store><img src="../img/amap-n.png" alt=""><span>AMAP-N</span></a><button type="button" class="menu-btn" id="open" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button></div></header><div class="scrim" id="scrim"></div><nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert><div class="drawer-top"><button type="button" class="close-btn" id="close" aria-label="Close"><i></i></button></div><ul><li style="--i:0"><a href="https://amap.hatoghx.com/" data-store><b data-i="home">ホーム</b></a></li><li style="--i:1"><a href="https://amap.hatoghx.com/products" data-store><b data-i="shop">製品</b></a></li><li style="--i:2"><a href="../ja/" data-doc aria-current="page"><b data-i="docs">ドキュメント</b></a></li><li style="--i:3"><a href="https://amap.hatoghx.com/faq" data-store><b data-i="faq">Q&amp;A</b></a></li><li style="--i:4"><a href="https://amap.hatoghx.com/purchases" data-store><b data-i="history">購入履歴</b></a></li></ul><div class="lg" role="group" aria-label="Language"><button type="button" data-v="ja">日本語</button><button type="button" data-v="en">English</button><button type="button" data-v="zh">简体中文</button></div></nav>
+<main class="wrap"><div class="docs">
+<aside class="side"><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group cur"><a class="menu-title" href="features.html">Core Features</a><ul class="menu-list"><li class="menu-item"><a href="#features">Feature Matrix</a></li><li class="menu-item"><a href="#pipeline">Model & Motion Pipeline</a></li><li class="menu-item"><a href="#physics">Physics & SDEF</a></li><li class="menu-item"><a href="#live">Live & Network Input</a></li></ul></div><div class="menu-group"><a class="menu-title" href="editor.html">Editor Integration</a></div><div class="menu-group"><a class="menu-title" href="reference.html">Reference</a></div></aside>
+<article class="doc"><details class="mnav"><summary>Contents</summary><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group cur"><a class="menu-title" href="features.html">Core Features</a><ul class="menu-list"><li class="menu-item"><a href="#features">Feature Matrix</a></li><li class="menu-item"><a href="#pipeline">Model & Motion Pipeline</a></li><li class="menu-item"><a href="#physics">Physics & SDEF</a></li><li class="menu-item"><a href="#live">Live & Network Input</a></li></ul></div><div class="menu-group"><a class="menu-title" href="editor.html">Editor Integration</a></div><div class="menu-group"><a class="menu-title" href="reference.html">Reference</a></div></details><h1 class="pg">Core Features</h1>
+<section id="features">
+      <h2 class="section-heading">Feature Overview</h2>
+      <div class="cards-grid">
+        <div class="dc">
+          <h4>PMX Model Ingestion</h4>
+          <p>Complete skeleton, material mapping, morph target synthesis, rigid body setup, and display frame reconstruction.</p>
+        </div>
+        <div class="dc">
+          <h4>SDEF GPU Deformer</h4>
+          <p>Real-time spherical deformation algorithm executed via the Deformer Graph compute framework for skinning integrity.</p>
+        </div>
+        <div class="dc">
+          <h4>VMD Import</h4>
+          <p>Imports VMD motion into Animation Sequences and VMD camera data into Level Sequences.</p>
+        </div>
+        <div class="dc">
+          <h4>Bullet Physics Integration</h4>
+          <p>Dedicated rigid body, constraint joint, and soft body dynamics simulation with in-editor visualizers.</p>
+        </div>
+        <div class="dc">
+          <h4>Parent Constraint</h4>
+          <p>Production actor component providing Target Actor, Target Bone, procedural weight interpolation, and offset preservation.</p>
+        </div>
+        <div class="dc">
+          <h4>Live Input</h4>
+          <p>Receives motion over the VMC protocol.</p>
+        </div>
+      <div class="dc">
+          <h4>VMD Export</h4>
+          <p>Exports Animation Sequences and Sequencer cameras to VMD.</p>
+        </div>
+      <div class="dc">
+          <h4>Physics Result Baking</h4>
+          <p>Bakes poses including physics and IK into an Animation Sequence.</p>
+        </div>
+      </div>
+    </section>
+<section id="pipeline">
+      <h2 class="section-heading">Model & Motion Pipeline</h2>
+      <h3 class="sub-heading">PMX Bone Solver & Correction</h3>
+      <p>The built-in PMX Bone Solver manages Inverse Kinematics (IK), append transform grants, and twist bone stabilization. Twist Position Correction automatically realigns twist bones along the trajectory between upper and lower joint nodes.</p>
+      <h3 class="sub-heading">VMD Camera Sequencing</h3>
+      <p>Use VMD Camera Import and VMD Camera Export on the Sequencer toolbar. Import creates 2 to 10 cameras with a 16:9 filmback.</p>
+    </section>
+<section id="physics">
+      <h2 class="section-heading">Physics & SDEF Deformation</h2>
+      <p>AMAP-Studio bundles prebuilt static binaries of the Bullet Physics SDK, enabling rigid body collision and soft body cloth/hair simulations alongside standard Chaos physics.</p>
+      <div class="callout callout-warn">
+        <strong>Deformer Graph Prerequisite:</strong> SDEF deformation utilizes the engine Compute Framework and Deformer Graph plugins included with Unreal Engine 5.8.
+      </div>
+    </section>
+<section id="live">
+      <h2 class="section-heading">Live & Network Input</h2>
+      <p>Network receiver sockets are instantiated strictly when live capture sessions are initialized:</p>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Protocol / Workflow</th><th>Default Endpoint</th><th>Description</th></tr>
+          
+          <tr><td><strong>VMC Motion Receiver</strong></td><td>UDP port 39539 (configurable)</td><td>Real-time full-body tracking synchronization</td></tr>
+        </table>
+      </div>
+    </section><nav class="pager"><a class="pv2" href="./"><small>Previous</small>Getting Started</a><a class="nx2" href="editor.html"><small>Next</small>Editor Integration</a></nav></article>
+<aside class="toc"><div class="toc-title">Contents</div><ul class="toc-list"><li><a href="#features">Feature Matrix</a></li><li><a href="#pipeline">Model & Motion Pipeline</a></li><li><a href="#physics">Physics & SDEF</a></li><li><a href="#live">Live & Network Input</a></li></ul></aside>
+</div>
+<footer class="ft">© 2026 hato. All rights reserved.</footer>
+</main>
+<script src="../js/app.js?v=20261130"></script>
+</body></html>

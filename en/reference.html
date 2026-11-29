@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141414">
+<title>Reference | AMAP-Studio Documentation</title>
+<meta name="description" content="Official documentation for AMAP-Studio - Unreal Engine 5.8 plugin for PMX/VMD pipeline, SDEF deformation, Bullet physics, and live input.">
+<meta property="og:title" content="AMAP-Studio Documentation"><meta property="og:image" content="https://amap.hatoghx.com/img/amap-n.png">
+<link rel="icon" href="../img/amap-n.png">
+<link rel="stylesheet" href="../css/style.css?v=20261130">
+</head>
+<body data-nav="docs" data-docslang="en">
+<header><div class="wrap top"><a class="brand" href="https://amap.hatoghx.com/" data-store><img src="../img/amap-n.png" alt=""><span>AMAP-N</span></a><button type="button" class="menu-btn" id="open" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button></div></header><div class="scrim" id="scrim"></div><nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert><div class="drawer-top"><button type="button" class="close-btn" id="close" aria-label="Close"><i></i></button></div><ul><li style="--i:0"><a href="https://amap.hatoghx.com/" data-store><b data-i="home">ホーム</b></a></li><li style="--i:1"><a href="https://amap.hatoghx.com/products" data-store><b data-i="shop">製品</b></a></li><li style="--i:2"><a href="../ja/" data-doc aria-current="page"><b data-i="docs">ドキュメント</b></a></li><li style="--i:3"><a href="https://amap.hatoghx.com/faq" data-store><b data-i="faq">Q&amp;A</b></a></li><li style="--i:4"><a href="https://amap.hatoghx.com/purchases" data-store><b data-i="history">購入履歴</b></a></li></ul><div class="lg" role="group" aria-label="Language"><button type="button" data-v="ja">日本語</button><button type="button" data-v="en">English</button><button type="button" data-v="zh">简体中文</button></div></nav>
+<main class="wrap"><div class="docs">
+<aside class="side"><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group"><a class="menu-title" href="features.html">Core Features</a></div><div class="menu-group"><a class="menu-title" href="editor.html">Editor Integration</a></div><div class="menu-group cur"><a class="menu-title" href="reference.html">Reference</a><ul class="menu-list"><li class="menu-item"><a href="#technical">Technical Information</a></li><li class="menu-item"><a href="#modules">Code Modules</a></li><li class="menu-item"><a href="#thirdparty">Third-Party Notices</a></li><li class="menu-item"><a href="#support">Support & Issues</a></li></ul></div></aside>
+<article class="doc"><details class="mnav"><summary>Contents</summary><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group"><a class="menu-title" href="features.html">Core Features</a></div><div class="menu-group"><a class="menu-title" href="editor.html">Editor Integration</a></div><div class="menu-group cur"><a class="menu-title" href="reference.html">Reference</a><ul class="menu-list"><li class="menu-item"><a href="#technical">Technical Information</a></li><li class="menu-item"><a href="#modules">Code Modules</a></li><li class="menu-item"><a href="#thirdparty">Third-Party Notices</a></li><li class="menu-item"><a href="#support">Support & Issues</a></li></ul></div></details><h1 class="pg">Reference</h1>
+<section id="technical">
+      <h2 class="section-heading">Technical Specifications</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Network Replicated</th><td>No</td></tr>
+          <tr><th>Supported Development Platforms</th><td>Windows: Yes, Mac: No</td></tr>
+          <tr><th>Supported Target Build Platforms</th><td>Win64</td></tr>
+          <tr><th>Number of Blueprints</th><td>0 (Pure C++ Architecture)</td></tr>
+          <tr><th>C++ Classes & Types</th><td>25 UCLASS, 29 USTRUCT, 8 UENUM, Native helpers</td></tr>
+        </table>
+      </div>
+    </section>
+<section id="modules">
+      <h2 class="section-heading">Code Modules</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Module Name</th><th>Module Type</th><th>Loading Phase</th></tr>
+<tr><td><code>AMAP_Runtime</code></td><td>Runtime</td><td>Default</td></tr>
+<tr><td><code>AMAP_Editor</code></td><td>UncookedOnly</td><td>PreDefault</td></tr>
+<tr><td><code>AMAP_Deform</code></td><td>Editor</td><td>PostEngineInit</td></tr>
+<tr><td><code>AMAP_Capture</code></td><td>Runtime</td><td>Default</td></tr>
+<tr><td><code>AMAP_VmdCamera</code></td><td>Editor</td><td>Default</td></tr>
+<tr><td><code>AMAP_Importer</code></td><td>Editor</td><td>PostEngineInit</td></tr>
+<tr><td><code>AMAP_Exporter</code></td><td>Editor</td><td>PostEngineInit</td></tr>
+<tr><td><code>AMAP_BulletRuntime</code></td><td>Runtime</td><td>Default</td></tr>
+<tr><td><code>AMAP_BulletEditor</code></td><td>UncookedOnly</td><td>Default</td></tr>
+</table>
+      </div>
+    </section>
+<section id="thirdparty">
+      <h2 class="section-heading">Third-Party Notices</h2>
+      <p>AMAP-Studio utilizes the Bullet Physics 3 SDK under the zlib license for collision and dynamics simulation.</p>
+      <p>VMD camera import uses a modified version of <a href="https://github.com/noname0310/UE-MMD-Camera-Importer" target="_blank" rel="noopener">UE-MMD-Camera-Importer</a> (Copyright (c) 2023 noname0310) under the MIT license. See the bundled <code>ThirdParty-Notices.txt</code>.</p>
+    </section>
+<section id="support">
+      <h2 class="section-heading">Support & Community</h2>
+      <p>For questions, feature feedback, and issue tracking, please visit the official repository:</p>
+      <p><a href="https://github.com/hatoghx/AMAP-Studio/issues" target="_blank" class="btn o in">Open Issue on GitHub</a></p>
+    </section><nav class="pager"><a class="pv2" href="editor.html"><small>Previous</small>Editor Integration</a><span></span></nav></article>
+<aside class="toc"><div class="toc-title">Contents</div><ul class="toc-list"><li><a href="#technical">Technical Information</a></li><li><a href="#modules">Code Modules</a></li><li><a href="#thirdparty">Third-Party Notices</a></li><li><a href="#support">Support & Issues</a></li></ul></aside>
+</div>
+<footer class="ft">© 2026 hato. All rights reserved.</footer>
+</main>
+<script src="../js/app.js?v=20261130"></script>
+</body></html>

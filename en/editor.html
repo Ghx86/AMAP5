@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141414">
+<title>Editor Integration | AMAP-Studio Documentation</title>
+<meta name="description" content="Official documentation for AMAP-Studio - Unreal Engine 5.8 plugin for PMX/VMD pipeline, SDEF deformation, Bullet physics, and live input.">
+<meta property="og:title" content="AMAP-Studio Documentation"><meta property="og:image" content="https://amap.hatoghx.com/img/amap-n.png">
+<link rel="icon" href="../img/amap-n.png">
+<link rel="stylesheet" href="../css/style.css?v=20261130">
+</head>
+<body data-nav="docs" data-docslang="en">
+<header><div class="wrap top"><a class="brand" href="https://amap.hatoghx.com/" data-store><img src="../img/amap-n.png" alt=""><span>AMAP-N</span></a><button type="button" class="menu-btn" id="open" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button></div></header><div class="scrim" id="scrim"></div><nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert><div class="drawer-top"><button type="button" class="close-btn" id="close" aria-label="Close"><i></i></button></div><ul><li style="--i:0"><a href="https://amap.hatoghx.com/" data-store><b data-i="home">ホーム</b></a></li><li style="--i:1"><a href="https://amap.hatoghx.com/products" data-store><b data-i="shop">製品</b></a></li><li style="--i:2"><a href="../ja/" data-doc aria-current="page"><b data-i="docs">ドキュメント</b></a></li><li style="--i:3"><a href="https://amap.hatoghx.com/faq" data-store><b data-i="faq">Q&amp;A</b></a></li><li style="--i:4"><a href="https://amap.hatoghx.com/purchases" data-store><b data-i="history">購入履歴</b></a></li></ul><div class="lg" role="group" aria-label="Language"><button type="button" data-v="ja">日本語</button><button type="button" data-v="en">English</button><button type="button" data-v="zh">简体中文</button></div></nav>
+<main class="wrap"><div class="docs">
+<aside class="side"><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group"><a class="menu-title" href="features.html">Core Features</a></div><div class="menu-group cur"><a class="menu-title" href="editor.html">Editor Integration</a><ul class="menu-list"><li class="menu-item"><a href="#menu">Menu & Toolbar</a></li><li class="menu-item"><a href="#dependencies">Dependencies</a></li></ul></div><div class="menu-group"><a class="menu-title" href="reference.html">Reference</a></div></aside>
+<article class="doc"><details class="mnav"><summary>Contents</summary><div class="menu-group"><a class="menu-title" href="./">Getting Started</a></div><div class="menu-group"><a class="menu-title" href="features.html">Core Features</a></div><div class="menu-group cur"><a class="menu-title" href="editor.html">Editor Integration</a><ul class="menu-list"><li class="menu-item"><a href="#menu">Menu & Toolbar</a></li><li class="menu-item"><a href="#dependencies">Dependencies</a></li></ul></div><div class="menu-group"><a class="menu-title" href="reference.html">Reference</a></div></details><h1 class="pg">Editor Integration</h1>
+<section id="menu">
+      <h2 class="section-heading">Editor Menu & Tools</h2>
+      <p>AMAP-Studio provides the following commands under the <strong>AMAP Studio</strong> editor menu. VMD camera data is handled from the Sequencer toolbar.</p>
+      <div class="table-wrap">
+        <table>
+<tr><th>Group</th><th>Command</th><th>Purpose</th></tr>
+<tr><td><span style="white-space:nowrap">Fix</span></td><td><strong>Twist Position Correction</strong></td><td>Moves twist bones back onto the line between the joints above and below them.</td></tr>
+<tr><td><span style="white-space:nowrap">Fix</span></td><td><strong>Reapply SDEF</strong></td><td>Reapplies PMX SDEF.</td></tr>
+<tr><td><span style="white-space:nowrap">Additional Import</span></td><td><strong>Add ABP Nodes</strong></td><td>Applies PMX IK, Bullet physics and non-vertex morphs to an Animation Blueprint.</td></tr>
+<tr><td><span style="white-space:nowrap">Additional Import</span></td><td><strong>Rig</strong></td><td>Creates an IK Rig, a Control Rig and game animation assets.</td></tr>
+<tr><td><span style="white-space:nowrap">Additional Import</span></td><td><strong>Retargeter</strong></td><td>Creates an IK Retargeter between an imported PMX and another Skeletal Mesh.</td></tr>
+<tr><td><span style="white-space:nowrap">Edit</span></td><td><strong>Material</strong></td><td>Changes the material type of an imported Skeletal Mesh.</td></tr>
+<tr><td><span style="white-space:nowrap">Edit</span></td><td><strong>Bake Physics Result</strong></td><td>Bakes the final pose, including physics and IK, into a new Animation Sequence.</td></tr>
+<tr><td><span style="white-space:nowrap">Export</span></td><td><strong>VMD Export Settings</strong></td><td>Exports an Animation Sequence to a VMD file.</td></tr>
+</table>
+      </div>
+    </section>
+<section id="dependencies">
+      <h2 class="section-heading">Plugin Dependencies</h2>
+      <h3 class="sub-heading">Required Engine Plugins (Shipped with UE 5.8)</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Plugin</th><th>Functionality</th></tr>
+          <tr><td><code>IKRig</code>, <code>ControlRig</code></td><td>Animation graph rigging and IK resolution.</td></tr>
+          <tr><td><code>ComputeFramework</code>, <code>DeformerGraph</code></td><td>GPU execution of SDEF deformation shaders.</td></tr>
+          
+        </table>
+      </div>
+      </section><nav class="pager"><a class="pv2" href="features.html"><small>Previous</small>Core Features</a><a class="nx2" href="reference.html"><small>Next</small>Reference</a></nav></article>
+<aside class="toc"><div class="toc-title">Contents</div><ul class="toc-list"><li><a href="#menu">Menu & Toolbar</a></li><li><a href="#dependencies">Dependencies</a></li></ul></aside>
+</div>
+<footer class="ft">© 2026 hato. All rights reserved.</footer>
+</main>
+<script src="../js/app.js?v=20261130"></script>
+</body></html>

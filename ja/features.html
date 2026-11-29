@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#141414">
+<title>機能一覧 | AMAP-Studio ドキュメント</title>
+<meta name="description" content="AMAP-Studio 公式ドキュメント - Unreal Engine 5.8 向け PMX/VMD パイプライン、SDEF 変形、Bullet 物理、ライブ入力プラグイン。">
+<meta property="og:title" content="AMAP-Studio ドキュメント"><meta property="og:image" content="https://amap.hatoghx.com/img/amap-n.png">
+<link rel="icon" href="../img/amap-n.png">
+<link rel="stylesheet" href="../css/style.css?v=20261130">
+</head>
+<body data-nav="docs" data-docslang="ja">
+<header><div class="wrap top"><a class="brand" href="https://amap.hatoghx.com/" data-store><img src="../img/amap-n.png" alt=""><span>AMAP-N</span></a><button type="button" class="menu-btn" id="open" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button></div></header><div class="scrim" id="scrim"></div><nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert><div class="drawer-top"><button type="button" class="close-btn" id="close" aria-label="Close"><i></i></button></div><ul><li style="--i:0"><a href="https://amap.hatoghx.com/" data-store><b data-i="home">ホーム</b></a></li><li style="--i:1"><a href="https://amap.hatoghx.com/products" data-store><b data-i="shop">製品</b></a></li><li style="--i:2"><a href="../ja/" data-doc aria-current="page"><b data-i="docs">ドキュメント</b></a></li><li style="--i:3"><a href="https://amap.hatoghx.com/faq" data-store><b data-i="faq">Q&amp;A</b></a></li><li style="--i:4"><a href="https://amap.hatoghx.com/purchases" data-store><b data-i="history">購入履歴</b></a></li></ul><div class="lg" role="group" aria-label="Language"><button type="button" data-v="ja">日本語</button><button type="button" data-v="en">English</button><button type="button" data-v="zh">简体中文</button></div></nav>
+<main class="wrap"><div class="docs">
+<aside class="side"><div class="menu-group"><a class="menu-title" href="./">導入ガイド</a></div><div class="menu-group cur"><a class="menu-title" href="features.html">機能一覧</a><ul class="menu-list"><li class="menu-item"><a href="#features">主要機能</a></li><li class="menu-item"><a href="#pipeline">モデル＆モーション処理</a></li><li class="menu-item"><a href="#physics">物理演算＆SDEF変形</a></li><li class="menu-item"><a href="#live">ライブ＆ネットワーク入力</a></li></ul></div><div class="menu-group"><a class="menu-title" href="editor.html">エディタ連携</a></div><div class="menu-group"><a class="menu-title" href="reference.html">リファレンス</a></div></aside>
+<article class="doc"><details class="mnav"><summary>目次</summary><div class="menu-group"><a class="menu-title" href="./">導入ガイド</a></div><div class="menu-group cur"><a class="menu-title" href="features.html">機能一覧</a><ul class="menu-list"><li class="menu-item"><a href="#features">主要機能</a></li><li class="menu-item"><a href="#pipeline">モデル＆モーション処理</a></li><li class="menu-item"><a href="#physics">物理演算＆SDEF変形</a></li><li class="menu-item"><a href="#live">ライブ＆ネットワーク入力</a></li></ul></div><div class="menu-group"><a class="menu-title" href="editor.html">エディタ連携</a></div><div class="menu-group"><a class="menu-title" href="reference.html">リファレンス</a></div></details><h1 class="pg">機能一覧</h1>
+<section id="features">
+      <h2 class="section-heading">主要機能</h2>
+      <div class="cards-grid">
+        <div class="dc">
+          <h4>PMX モデル読み込み</h4>
+          <p>スケルトン構造、マテリアル対応、モーフターゲット、剛体設定、表示枠の再構築を完全に実行します。</p>
+        </div>
+        <div class="dc">
+          <h4>SDEF GPU デフォーマ</h4>
+          <p>Deformer Graph を通じて球状スキニング補間（SDEF）を GPU 上でリアルタイムに変形処理します。</p>
+        </div>
+        <div class="dc">
+          <h4>VMD インポート</h4>
+          <p>VMDモーションはアニメーションシーケンスに、VMDカメラはレベルシーケンスにインポートします。</p>
+        </div>
+        <div class="dc">
+          <h4>Bullet 物理シミュレーション</h4>
+          <p>剛体、制約ジョイント、ソフトボディのシミュレーションとエディタ内可視化機能を提供します。</p>
+        </div>
+        <div class="dc">
+          <h4>Parent Constraint</h4>
+          <p>対象アクター、対象ボーン、重み付けキーフレーム、オフセット保持を備えたコンポーネントです。</p>
+        </div>
+        <div class="dc">
+          <h4>ライブ入力</h4>
+          <p>VMC プロトコルの受信に対応します。</p>
+        </div>
+      <div class="dc">
+          <h4>VMD エクスポート</h4>
+          <p>アニメーションシーケンスと、シーケンサーのカメラを、VMDにエクスポートします。</p>
+        </div>
+      <div class="dc">
+          <h4>物理演算結果のベイク</h4>
+          <p>物理とIKを含むポーズを、アニメーションシーケンスへベイクします。</p>
+        </div>
+      </div>
+    </section>
+<section id="pipeline">
+      <h2 class="section-heading">モデル＆モーション処理</h2>
+      <h3 class="sub-heading">PMX ボーンソルバー＆補正</h3>
+      <p>インバースキネマティクス（IK）、付与親連動、捩りボーンの安定化を自動処理します。捩り位置補正機能により、上下関節の直線上に捩りボーンの位置を正しく再配置します。</p>
+      <h3 class="sub-heading">VMD カメラシーケンス</h3>
+      <p>VMDカメラは、シーケンサーの「VMD Camera インポート」「VMD Camera エクスポート」から扱います。カメラは2〜10台で、インポートでは16:9のカメラを作成します。</p>
+    </section>
+<section id="physics">
+      <h2 class="section-heading">物理演算＆SDEF変形</h2>
+      <p>静的リンクされた Bullet Physics 3 SDK を内蔵しており、Chaos 物理と併用して剛体衝突やクロス・ヘア等のシミュレーションを実行できます。</p>
+      <div class="callout callout-warn">
+        <strong>Deformer Graph の要件：</strong> SDEF 変形には、Unreal Engine 5.8 に同梱されている Compute Framework および Deformer Graph プラグインが必要です。
+      </div>
+    </section>
+<section id="live">
+      <h2 class="section-heading">ライブ＆ネットワーク入力</h2>
+      <p>ライブキャプチャ機能の実行時のみ、ローカル UDP ソケットを受信ポートとして開放します。</p>
+      <div class="table-wrap">
+        <table>
+          <tr><th>プロトコル／機能</th><th>既定ポート</th><th>役割</th></tr>
+          
+          <tr><td><strong>VMC モーション受信</strong></td><td>UDP ポート 39539（変更可能）</td><td>全身トラッキングのリアルタイム同期</td></tr>
+        </table>
+      </div>
+    </section><nav class="pager"><a class="pv2" href="./"><small>前へ</small>導入ガイド</a><a class="nx2" href="editor.html"><small>次へ</small>エディタ連携</a></nav></article>
+<aside class="toc"><div class="toc-title">目次</div><ul class="toc-list"><li><a href="#features">主要機能</a></li><li><a href="#pipeline">モデル＆モーション処理</a></li><li><a href="#physics">物理演算＆SDEF変形</a></li><li><a href="#live">ライブ＆ネットワーク入力</a></li></ul></aside>
+</div>
+<footer class="ft">© 2026 hato. All rights reserved.</footer>
+</main>
+<script src="../js/app.js?v=20261130"></script>
+</body></html>
